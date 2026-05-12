@@ -101,11 +101,16 @@ export default function Footer() {
           <p className="font-inter text-xs text-white/25">
             Detached © 2026
           </p>
-          <p className="font-inter text-xs text-white/20">
-            Réalisé par{" "}
-            <span className="text-white/30 hover:text-white/50 transition-colors">
+          <p className="font-inter text-xs text-white/50">
+            Site conçu par{" "}
+            <a
+              href="https://codorea.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-white transition-colors duration-200"
+            >
               Codorea
-            </span>
+            </a>
           </p>
         </div>
       </div>
