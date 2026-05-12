@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { motion, useInView } from "framer-motion";
 
 const BranchIcon = () => (
@@ -51,6 +52,7 @@ const courses = [
     level: "Tous niveaux",
     duration: "75 min",
     bg: "bg-background",
+    href: "/cours/hatha",
   },
   {
     icon: <FlowIcon />,
@@ -59,6 +61,7 @@ const courses = [
     level: "Intermédiaire",
     duration: "60 min",
     bg: "bg-surface",
+    href: "/cours/vinyasa",
   },
   {
     icon: <MoonIcon />,
@@ -67,6 +70,7 @@ const courses = [
     level: "Tous niveaux",
     duration: "75 min",
     bg: "bg-surface",
+    href: "/cours/yin",
   },
   {
     icon: <LotusIcon />,
@@ -75,6 +79,7 @@ const courses = [
     level: "Tous niveaux",
     duration: "45 min",
     bg: "bg-background",
+    href: "/cours/meditation",
   },
 ];
 
@@ -126,7 +131,10 @@ export default function Courses() {
               animate={inView ? "visible" : "hidden"}
               whileHover={{ y: -4 }}
               transition={{ type: "spring", stiffness: 300, damping: 20 }}
-              className={`group ${course.bg} border border-border rounded-2xl p-8 lg:p-10 cursor-none hover:border-accent transition-all duration-300 hover:shadow-[0_8px_30px_rgba(124,155,126,0.1)]`}
+            >
+            <Link
+              href={course.href}
+              className={`group block ${course.bg} border border-border rounded-2xl p-8 lg:p-10 cursor-none hover:border-accent transition-all duration-300 hover:shadow-[0_8px_30px_rgba(124,155,126,0.1)]`}
             >
               <div className="flex items-start justify-between mb-6">
                 <div className="p-3 rounded-xl bg-accent/8 group-hover:bg-accent/15 transition-colors duration-300">
@@ -153,6 +161,7 @@ export default function Courses() {
                 <span className="font-inter text-sm font-medium">En savoir plus</span>
                 <span className="text-sm">→</span>
               </div>
+            </Link>
             </motion.div>
           ))}
         </div>

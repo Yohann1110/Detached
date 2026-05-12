@@ -15,12 +15,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Detached — Studio de Yoga à Paris",
+  title: "Detached — Studio de Yoga",
   description:
-    "Revenez à l'essentiel. Un espace pour ralentir, respirer et retrouver l'équilibre. Cours de yoga pour tous les niveaux à Paris.",
-  keywords: "yoga, paris, studio yoga, hatha yoga, vinyasa, yin yoga, méditation",
+    "Revenez à l'essentiel. Un espace pour ralentir, respirer et retrouver l'équilibre. Cours de yoga pour tous les niveaux.",
+  keywords: "yoga, studio yoga, hatha yoga, vinyasa, yin yoga, méditation",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", type: "image/x-icon" },
+    ],
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
   openGraph: {
-    title: "Detached — Studio de Yoga à Paris",
+    title: "Detached — Studio de Yoga",
     description: "Revenez à l'essentiel.",
     url: "https://detached.fr",
     siteName: "Detached",

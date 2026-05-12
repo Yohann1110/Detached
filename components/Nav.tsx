@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
@@ -41,13 +42,12 @@ export default function Nav() {
         transition={{ duration: 0.4 }}
       >
         <nav className="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
-          <a
-            href="#"
-            className="font-playfair text-2xl font-bold text-text-primary tracking-tight"
-            onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+          <Link
+            href="/"
+            className="font-playfair text-2xl font-bold text-text-primary tracking-tight hover:opacity-80 transition-opacity duration-200"
           >
             Detached
-          </a>
+          </Link>
 
           {/* Desktop links */}
           <ul className="hidden md:flex items-center gap-10">

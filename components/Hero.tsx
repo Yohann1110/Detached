@@ -99,7 +99,7 @@ export default function Hero() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, delay: 0.1 }}
         >
-          Studio de yoga · Paris
+          Studio de yoga
         </motion.p>
 
         {/* H1 */}

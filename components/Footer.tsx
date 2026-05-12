@@ -85,7 +85,7 @@ export default function Footer() {
               >
                 hello@detached.fr
               </a>
-              <p className="font-inter text-sm text-white/30">Paris, France</p>
+              <p className="font-inter text-sm text-white/30">Studio de yoga</p>
               <p className="font-inter text-sm text-white/30">
                 Lun–Sam · 7h–20h
               </p>
@@ -99,7 +99,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-inter text-xs text-white/25">
-            Detached © 2026 · Paris, France
+            Detached © 2026
           </p>
           <p className="font-inter text-xs text-white/20">
             Réalisé par{" "}
